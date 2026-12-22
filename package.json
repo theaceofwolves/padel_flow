@@ -19,7 +19,7 @@
     "@upstash/ratelimit": "^2",
     "@upstash/redis": "^1",
     "@uploadthing/react": "^7",
-    "next": "15.3.0",
+    "next": "15.5.31",
     "pusher": "^5",
     "pusher-js": "^8",
     "react": "^19",
@@ -33,7 +33,7 @@
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "eslint": "^9",
-    "eslint-config-next": "15.3.0",
+    "eslint-config-next": "15.5.31",
     "prisma": "^6",
     "tailwindcss": "^4",
     "typescript": "^5"
